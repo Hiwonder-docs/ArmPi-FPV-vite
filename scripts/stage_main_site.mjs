@@ -19,7 +19,7 @@ await cp(
 
 await cp(
   join(repositoryRoot, 'docs/_static/source_code'),
-  join(targetDir, 'docs/_static/source_code'),
+  join(targetDir, '_static/source_code'),
   { recursive: true, force: true }
 )
 
