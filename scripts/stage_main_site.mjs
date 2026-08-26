@@ -17,6 +17,12 @@ await cp(
   { recursive: true }
 )
 
+await cp(
+  join(repositoryRoot, 'docs/_static/source_code'),
+  join(targetDir, 'docs/_static/source_code'),
+  { recursive: true, force: true }
+)
+
 await convertRasterImagesToWebp(targetDir)
 
 console.log('Staged files to:', targetDir)
